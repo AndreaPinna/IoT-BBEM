@@ -8,7 +8,7 @@ The dataset documents search results, extracted study attributes,
 the coding codebook, axial codes, and the axial coding used in the study
 The dataset is intended to enable reproducibility of selection and coding decisions-
 
-Contents (spreadsheet: 7 sheets)
+Contents (spreadsheet: 6 sheets)
 
     SCOPUS 1 — Query 1: [Scopus query]
     
@@ -20,24 +20,17 @@ Contents (spreadsheet: 7 sheets)
   
     Coding codebook
     
-    Axial codes
-    
-    Axial coding (detailed)
+    Axial coding
     The full list of axial codes with enumerated Includes and Relationships. 
-    This sheet contains the 12 axial categories used to aggregate and interpret 
+    This sheet contains the 7 axial categories used to aggregate and interpret 
     codes:
-        Devices & Hardware
-        Communication & Protocols
-        Edge & Offloading Patterns
-        Ledger & Consensus Design
-        Security & Trust Mechanisms
-        Privacy & Regulation
-        Applications & Market Models
-        Performance & Metrics
-        Implementation & Validation Level
-        Integration & Interoperability
-        Threats & Vulnerabilities
-        Design Patterns & Architectures
+       Devices and Hardware
+       Consensus and Ledger Types
+       Security and Privacy Primitives
+       Market and Interaction Models
+       Edge Roles and Offloading
+       Communication and Protocol Patterns
+       Performance and Benchmarking
 
 Usage notes
 
